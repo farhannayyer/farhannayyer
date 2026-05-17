@@ -1,6 +1,4 @@
-Hi there 👋
-
-Here is a quick overview of what I am up to:
+💫 About Me:
 
 🔭 I’m currently working on enterprise-grade financial software solutions and microservices architecture at ING Hubs Romania.  
 🌱 I’m currently focusing on event-driven architectures and building robust Kafka-based integrations.  
